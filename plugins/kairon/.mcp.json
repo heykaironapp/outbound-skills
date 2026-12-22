@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kairon": {
+      "type": "http",
+      "url": "https://app.heykairon.com/mcp"
+    }
+  }
+}
