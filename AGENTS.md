@@ -13,6 +13,8 @@ skills/<name>/
 └── evals/evals.json  # prompts + assertions that check the skill
 ```
 
+`plugins/kairon/` is a second Claude plugin: it connects Claude to the Kairon MCP server and holds no skills. Bump `version` in its `plugin.json` on every shipped change. `scripts/build-kairon-zip.sh` builds the ZIP that customers upload in Claude.
+
 ## Rules for a skill
 
 - `name` matches the folder name: lowercase, hyphens, 1–64 characters.

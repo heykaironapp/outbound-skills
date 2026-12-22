@@ -29,6 +29,8 @@ npx skills add heykairon/outbound-skills --skill lead-search
 /plugin install outbound-skills@outbound-skills
 ```
 
+**The Kairon plugin**, which connects Claude to your Kairon workspace, is in the same marketplace: `/plugin install kairon@outbound-skills`. See [plugins/kairon](plugins/kairon/).
+
 **By hand:** copy `skills/<name>/` into `.agents/skills/` (or `.claude/skills/`) in your project.
 
 ## Start here

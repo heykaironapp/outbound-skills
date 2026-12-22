@@ -1,0 +1,11 @@
+{
+  "name": "kairon",
+  "displayName": "Kairon",
+  "version": "1.0.0",
+  "description": "Connect Claude to your Kairon workspace: find B2B leads, define your ideal customer, build and run outreach campaigns, and follow replies.",
+  "author": { "name": "Kairon", "url": "https://heykairon.com" },
+  "homepage": "https://heykairon.com/mcp",
+  "repository": "https://github.com/heykaironapp/outbound-skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://heykairon.com/privacy"
+}
